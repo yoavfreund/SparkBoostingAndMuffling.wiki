@@ -8,14 +8,10 @@ The papers are in reverse chronological order. A recommended order for reading t
 1. A Short Introduction to Boosting . Freund and Schapire - 1999.
 1. Experiments with a New Boosting Algorithm . Freund and Schapire - 1996.
 1. **the main one** A Decision-Theoretic Generalization of on-Line Learning and an Application to Boosting . Freund and Schapire - 1997.
+1. Improved Boosting Algorithms Using Confidence-rated Predictions . Scapire and Singer - 1999.
+1. Additive Logistic Regression: a Statistical View of Boosting . Friedman, Hastie and Tibshirani - 1998.
+1. Boosting the Margin: A New Explanation for the Effectiveness of Voting Methods . Schapire, Freund and Lee - 1997.
+1. Logistic Regression, AdaBoost and Bregman Distances . Collins, Schapire and Singer - 2000.
+1. The alternating decision tree learning algorithm . Freund & Mason- 1999.
+1. BoosTexter: A Boosting-based System for Text Categorization . Schapire and Singer - 2000
 
-
-Logistic Regression, AdaBoost and Bregman Distances . Collins, Schapire and Singer - 2000.
-BoosTexter: A Boosting-based System for Text Categorization . Schapire and Singer - 2000
-The alternating decision tree learning algorithm . Freund - 1999.
-Improved Boosting Algorithms Using Confidence-rated Predictions . Scapire and Singer - 1999.
-A Short Introduction to Boosting . Freund and Schapire - 1999.
-Additive Logistic Regression: a Statistical View of Boosting . Friedman, Hastie and Tibshirani - 1998.
-
-Boosting the Margin: A New Explanation for the Effectiveness of Voting Methods . Schapire, Freund and Lee - 1997.
-Experiments with a New Boosting Algorithm . Freund and Schapire - 1996.
