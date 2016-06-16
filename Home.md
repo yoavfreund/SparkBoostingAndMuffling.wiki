@@ -6,8 +6,8 @@ Some Papers relevant to this project are listed [here](http://jboost.sourceforge
 The papers are in reverse chronological order. A recommended order for reading them is:
 
 1. A Short Introduction to Boosting . Freund and Schapire - 1999.
-2. Experiments with a New Boosting Algorithm . Freund and Schapire - 1996.
-3. **the main one** A Decision-Theoretic Generalization of on-Line Learning and an Application to Boosting . Freund and Schapire - 1997.
+1. Experiments with a New Boosting Algorithm . Freund and Schapire - 1996.
+1. **the main one** A Decision-Theoretic Generalization of on-Line Learning and an Application to Boosting . Freund and Schapire - 1997.
 
 
 Logistic Regression, AdaBoost and Bregman Distances . Collins, Schapire and Singer - 2000.
