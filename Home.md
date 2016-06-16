@@ -2,6 +2,7 @@ This package is an implementation of boosting, Boostexter, muffling, and AD-tree
 
 One ancestor to this software is [JBoost](http://jboost.sourceforge.net/index.html)
 
+
 Some Papers relevant to this project are listed [here](http://jboost.sourceforge.net/publications.html)  
 The papers are in reverse chronological order. A recommended order for reading them is:
 
