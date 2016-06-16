@@ -12,3 +12,6 @@ The papers are in reverse chronological order. A recommended order for reading t
 1. BoosTexter: A Boosting-based System for Text Categorization . Schapire and Singer - 2000
 
 Of Course, there is also the [Boosting Book](https://mitpress.mit.edu/books/boosting) which you can buy [from amazon](https://www.amazon.com/Boosting-Foundations-Algorithms-Adaptive-Computation/dp/0262526034)
+
+Akshay, please add pointers to papers about muffling here.
+
