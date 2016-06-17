@@ -16,8 +16,10 @@ Of Course, there is also the [Boosting Book](https://mitpress.mit.edu/books/boos
 
 Muffled learning is a framework for semi-supervised learning, using unlabeled data in general situations to augment labeled data in learning a predictor. The following papers describe the framework.
 
-> Optimally Combining Classifiers Using Unlabeled Data. Akshay Balsubramani and Yoav Freund. [Link to arXiv](http://arxiv.org/abs/1503.01811).
+> Optimally Combining Classifiers Using Unlabeled Data. Balsubramani and Freund. [Link to arXiv](http://arxiv.org/abs/1503.01811).
 
-> Scalable Semi-Supervised Aggregation of Classifiers. Akshay Balsubramani and Yoav Freund. [Link to arXiv](http://arxiv.org/abs/1506.05790).
+> Scalable Semi-Supervised Aggregation of Classifiers. Balsubramani and Freund. [Link to arXiv](http://arxiv.org/abs/1506.05790).
 
-> Optimal Binary Classifier Aggregation for General Losses. Akshay Balsubramani and Yoav Freund. [Link to arXiv](http://arxiv.org/abs/1510.00452).
+> Optimal Binary Classifier Aggregation for General Losses. Balsubramani and Freund. [Link to arXiv](http://arxiv.org/abs/1510.00452).
+
+> Muffled Semi-Supervised Learning. Balsubramani and Freund. [Link to arXiv](http://arxiv.org/abs/1605.08833).
