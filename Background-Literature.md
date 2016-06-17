@@ -13,5 +13,9 @@ The papers are in reverse chronological order. A recommended order for reading t
 
 Of Course, there is also the [Boosting Book](https://mitpress.mit.edu/books/boosting) which you can buy [from amazon](https://www.amazon.com/Boosting-Foundations-Algorithms-Adaptive-Computation/dp/0262526034)
 
-Akshay, please add pointers to papers about muffling here.
 
+Muffled learning is a framework for semi-supervised learning, using unlabeled data in general situations to augment labeled data in learning a predictor. The following papers describe the framework.
+
+> Optimally Combining Classifiers Using Unlabeled Data. Akshay Balsubramani and Yoav Freund. [Link to arXiv](http://arxiv.org/abs/1503.01811).
+> Scalable Semi-Supervised Aggregation of Classifiers. Akshay Balsubramani and Yoav Freund. [Link to arXiv](http://arxiv.org/abs/1506.05790).
+> Optimal Binary Classifier Aggregation for General Losses. Akshay Balsubramani and Yoav Freund. [Link to arXiv](http://arxiv.org/abs/1510.00452).
